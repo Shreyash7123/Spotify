@@ -1,0 +1,117 @@
+body {
+    background-color: antiquewhite;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    font-family: 'Lora', serif;
+}
+
+h1 {
+    margin-top: 10px;
+    margin-left: 20px;
+}
+
+nav ul li {
+    padding: 0 12px;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    height: 70px;
+    background-color: black;
+    color: white;
+}
+
+.brand img {
+    width: 50px;
+    padding: 0 10px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    font-weight: bolder;
+}
+
+.container {
+    min-height: 72vh;
+    background-color: black;
+    color: white;
+    font-family: 'Lora', serif;
+    display: flex;
+    flex-direction: column;
+    background-image: url(bg.png);
+    width: 70%;
+    margin: 23px auto;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.bottom {
+    position: sticky;
+    height: 100px;
+    background-color: black;
+    color: white;
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.icons {
+    font-size: 2rem;
+    margin-top: 8px;
+}
+
+#myProgressBar {
+    width: 80vw;
+    cursor: pointer;
+}
+
+.songItemContainer {
+    margin-top: 25px;
+}
+
+.songItem {
+    height: 50px;
+    display: flex;
+    background-color: white;
+    width: 45%;
+    color: black;
+    margin: 12px;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 44px;
+    padding: 0 10px;
+}
+
+.timestamp {
+    margin: 0 23px;
+}
+
+.timestamp i {
+    cursor: pointer;
+}
+
+.songItem img {
+    width: 33px;
+    margin: 0 13px;
+    border-radius: 50px;
+}
+
+.songInfo {
+    position: absolute;
+    left: 10vw;
+    color: azure;
+    font-family: 'Lora', serif;
+    display: flex;
+    align-items: center;
+}
